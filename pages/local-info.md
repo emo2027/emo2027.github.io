@@ -117,6 +117,11 @@ April in Exeter typically offers mild spring weather:
 - Free entry
 - Natural history, world cultures, and local history
 
+**[Bill Douglas Cinema Museum](https://www.bdcmuseum.org.uk/)**
+
+- Museum of cinema and popular culture in the Old Library on the Streatham Campus
+- Free entry, open daily
+
 **[Exeter Quayside](https://www.visitexeter.com/things-to-do/exeter-quayside-p1215273)**
 
 - Historic waterfront area
@@ -139,6 +144,26 @@ April in Exeter typically offers mild spring weather:
 
 - English Riviera beaches
 - Torquay, Paignton, and Brixham
+
+**[Topsham](https://www.visitexeter.com/things-to-do/visit-topsham)**
+
+- Historic riverside town on the Exe estuary
+- About 20 minutes by train on the Avocet Line
+
+**[Exmouth Seafront](https://www.visitexmouth.co.uk/things-to-do/exmouth-promenade)**
+
+- Two miles of sandy beach at the mouth of the Exe estuary
+- About 30 minutes by train on the Avocet Line
+
+**[Plymouth](https://www.visitplymouth.co.uk/)**
+
+- Historic waterfront city and naval port
+- About an hour by train
+
+**[Bristol](https://visitbristol.co.uk/)**
+
+- Harbourside city with museums and Brunel's SS Great Britain
+- About an hour by train
 
 ## Dining and Nightlife
 
@@ -165,6 +190,7 @@ Exeter offers diverse dining options:
 ### Vegetarian/Vegan
 
 - **[Herbies](https://herbiesrestaurant.co.uk/)** - Vegetarian restaurant
+- **[Sprout](https://maps.google.com/?q=Sprout+Cathedral+Yard+Exeter)** - Vegan café opposite the cathedral
 - Many restaurants offer vegetarian/vegan menus
 
 ## Practical Information
@@ -184,7 +210,7 @@ Exeter offers diverse dining options:
 ### Mobile Phones
 
 - UK uses GSM 900/1800 and 3G/4G/5G networks
-- EU roaming charges may apply post-Brexit
+- EU roaming charges may apply
 - Check with your provider before travelling
 
 ### Emergency Services
@@ -195,10 +221,10 @@ Exeter offers diverse dining options:
 
 ### Useful Apps
 
-- **[Stagecoach](https://www.stagecoachbus.com/)** - Local bus times (a night bus also runs half-hourly between midnight and 4 AM from the campus bus stop)
-- **Trainline** - Train tickets and times
-- **Citymapper** - Multi-modal transport planning
-- **Google Maps** - Navigation and local information
+- **[Stagecoach](https://www.stagecoachbus.com/app)** - Local bus times (a night bus also runs half-hourly between midnight and 4 AM from the campus bus stop)
+- **[Trainline](https://www.thetrainline.com/)** - Train tickets and times
+- **[Citymapper](https://citymapper.com/)** - Multi-modal transport planning
+- **[Google Maps](https://www.google.com/maps)** - Navigation and local information
 
 ## Visa Information
 
