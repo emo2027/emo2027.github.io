@@ -9,6 +9,10 @@ description: Accommodation options for EMO 2027 attendees in Exeter, UK.
 
 The conference venue is accessible from all recommended hotels by foot, bus, or taxi.
 
+{% comment %}
+Holland Hall is hidden because it can't be booked during the conference.
+Remove this comment block to show the section again.
+
 ## On-Campus Accommodation
 
 ### Holland Hall
@@ -25,8 +29,17 @@ Holland Hall offers comfortable en-suite accommodation on the Streatham Campus, 
 <div class="info-box notice">
   <p>Book Holland Hall through the University of Exeter's accommodation booking system (link to be provided).</p>
 </div>
+{% endcomment %}
 
 ## City Centre Hotels
+
+### Queens Court Hotel
+
+A little closer to campus than most city-centre hotels, though the walk to campus is still uphill. It is near Exeter Central station and within easy walking distance of both main railway stations.
+
+- **Address**: Bystock Terrace, Exeter EX4 4HY
+- **Facilities**: Bar and lounge
+- **Website**: [Queens Court Hotel](https://queenscourt-hotel.co.uk/)
 
 ### Exeter Rougemont Hotel
 
@@ -70,13 +83,25 @@ Boutique hotel in a historic building near the cathedral, offering luxury accomm
 
 ## Budget Options
 
-### Premier Inn Exeter Central
+### Premier Inn Exeter Central St Davids
 
-Reliable budget chain hotel with good value for money.
+Reliable budget chain hotel with good value for money, next to Exeter St Davids railway station.
 
 - **Distance to Campus**: 25-minute walk or bus ride
+- **Bus to Campus**: Stagecoach Line 4 runs from Exeter St Davids station, next to the hotel, to the Streatham Campus
 - **Facilities**: Restaurant, Wi-Fi
 - **Website**: [Premier Inn Exeter Central St Davids](https://www.premierinn.com/gb/en/hotels/england/devon/exeter/exeter-central-st-davids.html)
+
+### Premier Inn Exeter City Centre
+
+Budget chain hotel in Southernhay, on the east side of the city centre. Not to be confused with Premier Inn Exeter Central St Davids above.
+
+- **Address**: 2 Southernhay Gardens, Exeter EX1 1SG
+- **Website**: [Premier Inn Exeter City Centre](https://www.premierinn.com/gb/en/hotels/england/devon/exeter/exeter-city-centre.html)
+
+## Bed and Breakfasts
+
+A range of local bed and breakfasts are available near the campus and in the city centre. See [Visit Exeter's list of bed and breakfasts](https://www.visitexeter.com/places-to-stay/bed-and-breakfasts).
 
 ## Airbnb and Self-Catering
 
@@ -86,13 +111,6 @@ Exeter has many Airbnb and self-catering options throughout the city. When booki
 - **St James** - Between city centre and campus
 - **Heavitree** - Good bus connections
 - **City Centre** - Walking distance or easy bus ride
-
-## Booking Tips
-
-- **Book early** - April can be busy in Exeter, so we recommend booking accommodation as soon as your attendance is confirmed
-- **Look for deals** - Many hotels offer conference or long-stay discounts
-- **Consider location** - Staying closer to campus reduces travel time but city centre offers more evening options
-- **Check cancellation policies** - Ensure flexibility in case of travel changes
 
 ## Transportation to Campus
 
