@@ -48,6 +48,7 @@ Official website for the 14th International Conference on Evolutionary Multi-Cri
 │   ├── dates.yml        # Deadlines and countdown items
 │   ├── navigation.yml   # Navigation menu structure
 │   ├── organizers.yml   # Committee members
+│   ├── programme_committee.tsv # Programme committee (reviewers)
 │   ├── schedule.yml     # Programme schedule
 │   ├── social_events.yml# Social events content
 │   ├── sponsors.yml     # Sponsor information
@@ -134,6 +135,8 @@ Edit `_data/schedule.yml` to update the programme schedule. The programme page a
 ### Updating Committee Members
 
 Edit `_data/organizers.yml` to add or update committee members.
+
+The programme committee is in `_data/programme_committee.tsv`, a tab-separated file with `Name` and `Institution` columns, as supplied by the Programme Chairs. The page shows it in file order, so keep it sorted by surname. The export spells some names without accents and has out-of-date affiliations for two people, so if you replace it with a new one, reapply the corrections: accents for Bäck, Binois, Branke, Duro, Gaspar-Cunha, Lárraga and Paquete, and current affiliations for Liefooghe and Qingfu Zhang (matching their organiser cards).
 
 ### Updating Conference Facts
 

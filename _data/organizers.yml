@@ -117,5 +117,5 @@ contact:
 
 programme_committee:
   title: "Programme Committee"
-  heading: "To Be Announced"
-  note: "The full programme committee will be announced in mid-2026."
+  intro: "Everyone who reviewed at least one EMO 2027 submission, listed by surname."
+  # Members are listed in _data/programme_committee.tsv

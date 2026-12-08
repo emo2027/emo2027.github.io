@@ -37,10 +37,16 @@ The EMO conference series is guided by a steering committee. For the current mem
 
 ## {{ programme_committee.title }}
 
-<div class="info-box tbd">
-  <h3>{{ programme_committee.heading }}</h3>
-  <p>{{ programme_committee.note }}</p>
-</div>
+{{ programme_committee.intro }}
+
+<ul class="pc-list">
+  {% for member in site.data.programme_committee %}
+  <li>
+    <span class="pc-name">{{ member.Name | escape }}</span>
+    <span class="pc-affiliation">{{ member.Institution | escape }}</span>
+  </li>
+  {% endfor %}
+</ul>
 
 ## Contact
 

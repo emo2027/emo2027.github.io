@@ -9,7 +9,7 @@ This file tracks content and features that need to be completed for the website.
 - [ ] Competition Chairs
 - [x] Publicity Chairs
 - [x] Finance Chair (combined with Local Arrangement)
-- [ ] Program Committee members (mid-2026)
+- [x] Program Committee members
 
 ## Programme
 

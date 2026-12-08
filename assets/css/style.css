@@ -1086,6 +1086,28 @@ html.search-unavailable .nav-search {
   margin-top: var(--space-xs);
 }
 
+.pc-list {
+  list-style: none;
+  padding: 0;
+  column-gap: var(--space-xl);
+}
+
+.pc-list li {
+  break-inside: avoid;
+  margin-bottom: var(--space-sm);
+}
+
+.pc-name {
+  display: block;
+  font-weight: 600;
+}
+
+.pc-affiliation {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
 /* ========================
    Info Boxes
    ======================== */
@@ -1350,6 +1372,10 @@ tr.completed td {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .pc-list {
+    columns: 2;
+  }
+
   .feature-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1367,6 +1393,10 @@ tr.completed td {
 
   .organizer-grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pc-list {
+    columns: 3;
   }
 
   .hero-logo-wrap {
