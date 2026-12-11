@@ -60,7 +60,7 @@ Additional tickets for the welcome reception and conference dinner, e.g. for acc
 ## Important Dates
 
 <div class="info-box notice">
-  <strong>Note:</strong> All deadlines are at 23:59 Anywhere on Earth.
+  <strong>Note:</strong> All deadlines are at 23:59 Anywhere on Earth, except the standard registration deadline, which is in UK time.
 </div>
 
 <table>
@@ -75,7 +75,7 @@ Additional tickets for the welcome reception and conference dinner, e.g. for acc
     {% for milestone in registration_dates %}
     <tr>
       <td>{{ milestone.name }}</td>
-      <td>{% if milestone.date contains '-' %}{{ milestone.date | date: "%-d %B %Y" }}{% else %}{{ milestone.date }}{% endif %}</td>
+      <td>{% if milestone.date contains '-' %}{{ milestone.date | date: "%-d %B %Y" }}{% else %}{{ milestone.date }}{% endif %}{% if milestone.timezone %} ({{ milestone.timezone }}){% endif %}</td>
     </tr>
     {% endfor %}
     <tr>

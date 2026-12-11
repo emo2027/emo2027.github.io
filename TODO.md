@@ -21,11 +21,11 @@ This file tracks content and features that need to be completed for the website.
 
 - [x] Registration fees (Regular, Student, Tutorial Speaker - Early Bird & Standard)
 - [x] Early registration deadline
-- [ ] Standard registration deadline (may be needed for catering limits; Jonathan checking with EMO 2025 team)
+- [x] Standard registration deadline (15 March 2027, the store's last booking date; shown as UK time because it's unknown whether the store uses AoE)
 - [x] Registration system link (University of Exeter online store, live 11 December 2026)
 - [x] Cancellation policy
 - [x] Payment methods (store takes Mastercard, Visa, Visa Debit and Visa Electron; no Amex)
-- [ ] Confirm whether the store's deadlines are AoE or UTC
+- [ ] Confirm when the store switches from early-bird to standard prices (the site says 14 January 2027, AoE)
 - [ ] Visa support letters via registration system (currently by email)
 
 ## Call for Papers

@@ -121,6 +121,8 @@ Edit `_data/dates.yml` to update conference deadlines shown on the homepage and 
 - `include_in_calls`: show in the Calls page
 - `include_in_registration`: show in the Registration page
 - `include_in_calendar`: include in the deadlines ICS file
+- `aoe`: deadline is at 23:59 Anywhere on Earth; without it, the countdown runs to midnight UK time at the start of the date
+- `timezone`: label shown after a non-AoE deadline's date (e.g. "UK time") on the homepage, Registration page and ICS file
 
 ### Updating Programme Schedule
 

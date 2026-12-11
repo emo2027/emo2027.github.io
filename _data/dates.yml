@@ -67,8 +67,9 @@ dates:
 
   - name: "Standard Registration Deadline"
     id: "standard-registration-deadline"
-    date: "TBC"
-    aoe: true
+    date: "2027-03-15"
+    aoe: false
+    timezone: "UK time"
     completed: false
     include_in_registration: true
     include_in_calendar: true
