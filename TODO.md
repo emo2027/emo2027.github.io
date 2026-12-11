@@ -22,10 +22,10 @@ This file tracks content and features that need to be completed for the website.
 - [x] Registration fees (Regular, Student, Tutorial Speaker - Early Bird & Standard)
 - [x] Early registration deadline
 - [ ] Standard registration deadline (may be needed for catering limits; Jonathan checking with EMO 2025 team)
-- [ ] Registration system link (Event Exeter moving to Cvent from 1 October 2026)
+- [x] Registration system link (University of Exeter online store, live 11 December 2026)
 - [x] Cancellation policy
-- [ ] Payment methods (unknown until Cvent is live; Amex uncertain)
-- [ ] Confirm whether deadlines are AoE or UTC once Cvent is set up
+- [x] Payment methods (store takes Mastercard, Visa, Visa Debit and Visa Electron; no Amex)
+- [ ] Confirm whether the store's deadlines are AoE or UTC
 - [ ] Visa support letters via registration system (currently by email)
 
 ## Call for Papers
@@ -67,4 +67,4 @@ This file tracks content and features that need to be completed for the website.
 
 ---
 
-**Last updated:** September 2026
+**Last updated:** December 2026

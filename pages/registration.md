@@ -8,13 +8,13 @@ description: Registration fees, deadlines and policies for EMO 2027 - the 14th I
 ## Conference Registration
 
 <div class="info-box notice">
-  <h3>Registration Opening Soon</h3>
-  <p>The registration system will open soon. The registration fees and conditions are listed below; please check back for the registration link.</p>
+  <p>Registration for EMO 2027 is open on the University of Exeter online store. The registration fees and conditions are listed below.</p>
+  <a href="https://store.exeter.ac.uk/conferences-and-events/faculty-of-environment-science-and-economy/computer-science/14th-international-conference-on-evolutionary-multi-criterion-optimization-emo" class="btn btn-primary">Register Now</a>
 </div>
 
 ## Registration Fees
 
-All fees are in pounds sterling (GBP). Early bird rates apply to registrations completed by **14 January 2027**; standard rates apply from 15 January 2027 onwards.
+All fees are in pounds sterling (GBP) and are paid by card when you register. The online store accepts Mastercard, Visa, Visa Debit and Visa Electron. Early bird rates apply to registrations completed by **14 January 2027**; standard rates apply from 15 January 2027 onwards.
 
 | Category                            | Early Bird (until 14 Jan 2027) | Standard (from 15 Jan 2027) |
 | ----------------------------------- | ------------------------------ | --------------------------- |
