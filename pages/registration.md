@@ -7,8 +7,13 @@ description: Registration fees, deadlines and policies for EMO 2027 - the 14th I
 
 ## Conference Registration
 
+{% assign author_registration = site.data.dates.dates | where: "id", "author-registration-deadline" | first %}
+{% assign standard_registration = site.data.dates.dates | where: "id", "standard-registration-deadline" | first %}
+
 <div class="info-box notice">
   <p>Registration for EMO 2027 is open on the University of Exeter online store. The registration fees and conditions are listed below.</p>
+  <p><strong>Presenting authors:</strong> register by <strong>{{ author_registration.date | date: "%-d %B %Y" }}, AoE</strong>, for your paper/abstract to be included in the proceedings.<br>
+  <strong>Other attendees:</strong> register by {{ standard_registration.date | date: "%-d %B %Y" }}, {{ standard_registration.timezone }}.</p>
   <a href="https://store.exeter.ac.uk/conferences-and-events/faculty-of-environment-science-and-economy/computer-science/14th-international-conference-on-evolutionary-multi-criterion-optimization-emo" class="btn btn-primary">Register Now</a>
 </div>
 
@@ -16,7 +21,7 @@ description: Registration fees, deadlines and policies for EMO 2027 - the 14th I
 
 All fees are in pounds sterling (GBP) and are paid by card when you register. The online store accepts Mastercard, Visa, Visa Debit and Visa Electron. Early bird rates apply to registrations completed by **14 January 2027**; standard rates apply from 15 January 2027 onwards.
 
-| Category                            | Early Bird (until 14 Jan 2027) | Standard (from 15 Jan 2027) |
+| Category                            | Early Bird (until 14 Jan 2027)<br><small>Presenting authors: register by {{ author_registration.date | date: "%-d %b %Y" }}, AoE</small> | Standard (from 15 Jan 2027) |
 | ----------------------------------- | ------------------------------ | --------------------------- |
 | Regular                             | £500                           | £560                        |
 | Student                             | £370                           | £430                        |
@@ -86,8 +91,6 @@ Additional tickets for the welcome reception and conference dinner, e.g. for acc
 </table>
 
 ## Author Registration
-
-{% assign author_registration = site.data.dates.dates | where: "id", "author-registration-deadline" | first %}
 
 <div class="info-box warning">
   <strong>Important:</strong> To be included in the proceedings, each accepted paper/abstract must be covered under a registration of at least one of the authors who will present the work at the conference. This registration must be completed by the author registration deadline (<strong>{{ author_registration.date | date: "%-d %B %Y" }}, AoE</strong>).
