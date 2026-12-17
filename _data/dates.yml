@@ -14,7 +14,7 @@ dates:
     id: "author-notification"
     date: "2026-11-30"
     aoe: true
-    completed: false
+    completed: true
     include_in_calls: true
     include_in_calendar: true
     include_in_countdown: true
@@ -23,7 +23,7 @@ dates:
     id: "tutorial-proposal-deadline"
     date: "2026-12-02"
     aoe: true
-    completed: false
+    completed: true
     include_in_calls: true
     include_in_calendar: true
     include_in_countdown: false
@@ -32,7 +32,7 @@ dates:
     id: "tutorial-notification"
     date: "2026-12-11"
     aoe: true
-    completed: false
+    completed: true
     include_in_calls: true
     include_in_calendar: true
     include_in_countdown: false
@@ -41,7 +41,7 @@ dates:
     id: "camera-ready-deadline"
     date: "2026-12-14"
     aoe: true
-    completed: false
+    completed: true
     include_in_calls: true
     include_in_calendar: true
     include_in_countdown: true
