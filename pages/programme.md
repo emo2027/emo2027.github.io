@@ -29,9 +29,15 @@ EMO 2027 spans four days with the following structure:
 
 ## Tutorials
 
+Tutorials take place on Monday 5 April 2027. The accepted tutorials will be listed here once they are confirmed.
+
+{% comment %}
+Shown while tutorial proposals were open; hidden when the call closed in December 2026.
+
 Tutorial proposals are currently being solicited. Confirmed tutorials will be listed here once finalised.
 
 <a href="{{ '/calls/' | relative_url }}#tutorials" class="btn btn-secondary">Submit a Tutorial Proposal</a>
+{% endcomment %}
 
 {% comment %}
 ## Detailed Schedule
