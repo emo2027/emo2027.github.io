@@ -43,7 +43,7 @@ This file tracks content and features that need to be completed for the website.
 
 ## Social Events
 
-- [ ] Boat tour pricing
+- [ ] Tuesday social event details (boat trip cancelled December 2026; activity not yet chosen, so the site only says one is planned)
 - [x] Accompanying person registration fees (additional reception/dinner tickets on Registration page)
 
 ## Awards

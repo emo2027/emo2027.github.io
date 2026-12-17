@@ -22,6 +22,14 @@ events:
           label: "Welcome reception"
           detail: "Planned for the XFi Building (details to follow)"
 
+    - id: "social-event"
+      title: "Social Event"
+      schedule_id: "social-event"
+      intro: "A social event is planned for the evening after the first day of the main conference. Details will be announced here once confirmed."
+      at_a_glance:
+          label: "Social event"
+          detail: "Tuesday 6 April, evening (details to follow)"
+
     - id: "conference-banquet"
       title: "Conference Banquet"
       schedule_id: "conference-banquet"
